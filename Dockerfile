@@ -76,6 +76,7 @@ RUN mkdir -p /home/builder/widget \
         platform/emscripten/eduke32-net.js \
         platform/emscripten/grp-manifest.json \
         /home/builder/widget/ \
+    && cp assets/shareware/LICENSE.TXT assets/shareware/3dduke13.zip /home/builder/widget/ \
     && cp platform/tizen/icon.png /home/builder/widget/icon.png \
     && sed -i 's/__BUILD_ID__/tizen/g' /home/builder/widget/index.html \
     && cp platform/tizen/config.xml /home/builder/widget/config.xml \
